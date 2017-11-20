@@ -2,14 +2,14 @@ The encryption keys make use of a key derivation scheme, which is executed in th
 
 * UREK (User dependent and encrypts personal key partition, EFUSED)
   * DAAK (Debug Application [Authentication Key](Authentication-Keys))
-  * DAEK
+  * DAEK (Debug Application Encryption Key? Not used)
   * WAEK (Wireless PSK key)
 * CREK (Common, EFUSED)
   * DRAK (auth)
   * SAAK (sdr_auth, actually [Authentication key](Authentication-Keys))
     * PUEK (Used for upgrades, but sometimes replaced with a whitebox crypto key)
 * PREK (Used to encrypt key partition)
-* RREK (DEV, similar to PRAK)
+* RREK (DEV, similar to PREK)
 * IAEK (Used to encrypt certain partitions and is saved in the `bootarea`)
 * RIEK (DEV, similar to IAEK)
 * RUEK (DEV)
