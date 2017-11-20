@@ -32,7 +32,7 @@ Image files from DJI are used in several parts of the system, for example upgrad
   * 4B Name (identifier)
   * 4B Start offset
   * 4B Output size
-  * 4B Attributes (Last bit 0 means encrypted)
+  * 4B Attributes (Last bit 0 means encrypted with the Encryption Key)
   * 8B Address
   * 8B Reserved
 * RSA Signature of the Header (Size and Auth key described in header)
