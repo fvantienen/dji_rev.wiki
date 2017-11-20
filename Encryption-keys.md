@@ -14,4 +14,4 @@ The encryption keys make use of a key derivation scheme, which is executed in th
 * RIEK (DEV, similar to IAEK)
 * RUEK (DEV)
 
-* Note that the SAAK and DAAK are actually [Authentication Keys](Authentication-Keys), but are described here because of the key derivation scheme *
+*Note that the SAAK and DAAK are actually [Authentication Keys](Authentication-Keys), but are described here because of the key derivation scheme*
