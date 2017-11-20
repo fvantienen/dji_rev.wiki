@@ -15,7 +15,7 @@ Image files from DJI are used in several parts of the system, for example upgrad
   * 1B Compression
   * 1B Anti version
   * 4B Authentication algorithm (RSA,)
-  * 4B Authentication key identifier (see [Authentication keys](auth_keys))
+  * 4B Authentication key identifier (see [Authentication keys](Authentication-keys))
   * 4B Encryption key (see [Encryption keys](enc_keys))
   * 16B Scramble key (used as IV or key derivation for the encryption key)
   * 32B Image name (Verified, to make sure the correct image is loaded)
