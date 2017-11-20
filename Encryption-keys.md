@@ -1,4 +1,4 @@
-The encryption keys make use of a key derivation scheme, which is executed in the U-Boot bootloader. Only 2 AES encryption keys are saved in [EFUSES](LC1860#EFUSES), namely the `UREK` and `CREK`. Where the `CREK` is common between all devices and the `UREK` is unique for each chip. Below is an overview of the different encryption keys and from which key they are derived.
+The encryption keys make use of a key derivation scheme, which is executed in the U-Boot bootloader. Only 2 AES encryption keys are saved in [EFUSES](LC1860##efuse-layout), namely the `UREK` and `CREK`. Where the `CREK` is common between all devices and the `UREK` is unique for each chip. Below is an overview of the different encryption keys and from which key they are derived.
 
 * UREK (User dependent and encrypts personal key partition, EFUSED)
   * DAAK (Debug Application [Authentication Key](Authentication-Keys))
