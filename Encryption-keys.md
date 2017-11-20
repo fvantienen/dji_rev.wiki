@@ -13,3 +13,5 @@ The encryption keys make use of a key derivation scheme, which is executed in th
 * IAEK (Used to encrypt certain partitions and is saved in the `bootarea`)
 * RIEK (DEV, similar to IAEK)
 * RUEK (DEV)
+
+* Note that the SAAK and DAAK are actually [Authentication Keys](Authentication-Keys), but are described here because of the key derivation scheme*
