@@ -2,7 +2,7 @@ Image files from DJI are used in several parts of the system, for example upgrad
 
 ## Image structure
 * Header
-  * 4B Magic ("IM*H")
+  * 4B Magic (`IM*H` or `PL*H`)
   * 4B Version (Currently only 1 is seen)
   * 4B Size
   * 4B Reserved
