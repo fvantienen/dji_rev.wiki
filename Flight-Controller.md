@@ -1,0 +1,1 @@
+The Flight Controller (FC), is an Atmel SAME70 (ATSAME70Q21) running a µC/OS Real Time Operation System.
