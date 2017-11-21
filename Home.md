@@ -9,4 +9,4 @@ The mavic consists of the following parts:
 * FPGA
 * 4x ESC's
 * Gimbal (STM32F1)
-* Battery
+* [Battery](Battery)
