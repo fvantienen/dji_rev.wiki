@@ -1,4 +1,4 @@
-Image files from DJI are used in several parts of the system, for example upgrades, kernel partitions and geofence databases. These files have a particular structure and can be unpacked using the tools in this repository. The file structure of these files is described here.
+Image files from DJI are used in several parts of the system, for example upgrades, kernel partitions and geofence databases. These files have a particular structure and can be unpacked using the tools in this repository. The file structure of these files is described here and is used in [image.py](../../blob/master/tools/image.py).
 
 ## Image structure
 * Header
