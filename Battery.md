@@ -1,0 +1,1 @@
+The intelligent battery of the Mavic.
